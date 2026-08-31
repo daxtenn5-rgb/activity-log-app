@@ -32,7 +32,7 @@ jobs:
 
   docker-build-and-push:
     needs: build-and-test
-    if: github.ref == 'refs/heads/main' && secrets.DOCKER_USERNAME != ''
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
 
     steps:
