@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Docker Desktop Mockup</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-wrap">
+          <div class="docker-mark" aria-label="Docker logo">
+            <span class="docker-box"></span>
+            <span class="docker-box box-2"></span>
+            <span class="docker-box box-3"></span>
+          </div>
+          <div class="brand-text">docker<span>.desktop</span></div>
+          <div class="personal-pill">PERSONAL</div>
+        </div>
+
+        <div class="search-box">
+          <span class="search-icon">⌕</span>
+          <span>Search</span>
+          <span class="keycap">Ctrl+K</span>
+        </div>
+
+        <div class="top-actions">
+          <button class="icon-btn">?</button>
+          <button class="icon-btn notif">
+            <span class="bell">◔</span>
+            <span class="badge">2</span>
+          </button>
+          <button class="icon-btn gear">⚙</button>
+          <button class="icon-btn apps">▦</button>
+          <div class="avatar">K</div>
+          <button class="icon-btn close">×</button>
+        </div>
+      </header>
+
+      <div class="content-area">
+        <aside class="sidebar">
+          <nav class="nav-menu">
+            <div class="nav-item">
+              <span class="nav-icon">✦</span>
+              <span>Ask Gordon</span>
+              <span class="beta">BETA</span>
+            </div>
+            <div class="nav-item active">
+              <span class="nav-icon">◫</span>
+              <span>Containers</span>
+            </div>
+            <div class="nav-item">
+              <span class="nav-icon">▣</span>
+              <span>Images</span>
+            </div>
+            <div class="nav-item">
+              <span class="nav-icon">◫</span>
+              <span>Volumes</span>
+            </div>
+            <div class="nav-item">
+              <span class="nav-icon">⚙</span>
+              <span>Kubernetes</span>
+            </div>
+            <div class="nav-item">
+              <span class="nav-icon">⚡</span>
+              <span>Builds</span>
+            </div>
+            <div class="nav-item">
+              <span class="nav-icon">◌</span>
+              <span>Models</span>
+            </div>
+            <div class="nav-item">
+              <span class="nav-icon">⬡</span>
+              <span>MCP Toolkit</span>
+              <span class="beta">BETA</span>
+            </div>
+            <div class="nav-item">
+              <span class="nav-icon">◌</span>
+              <span>Docker Hub</span>
+            </div>
+            <div class="nav-item">
+              <span class="nav-icon">◌</span>
+              <span>Docker Scout</span>
+            </div>
+            <div class="nav-item">
+              <span class="nav-icon">◧</span>
+              <span>Extensions</span>
+            </div>
+          </nav>
+
+          <div class="sidebar-footer">
+            <button class="upgrade-btn">Upgrade plan</button>
+          </div>
+        </aside>
+
+        <main class="main-panel">
+          <div class="section-header">
+            <h2>Containers</h2>
+            <button class="feedback-link">Give feedback</button>
+          </div>
+
+          <div class="empty-state">
+            <div class="container-illustration" aria-hidden="true">
+              <div class="floating-tube tube-one"></div>
+              <div class="floating-tube tube-two"></div>
+              <div class="floating-tube tube-three"></div>
+            </div>
+
+            <h1>Your running containers show up here</h1>
+            <p>A container is an isolated environment for your code</p>
+          </div>
+
+          <div class="info-grid">
+            <article class="info-card primary">
+              <div class="info-icon">?</div>
+              <div class="info-content">
+                <h3>What is a container?</h3>
+                <div class="meta-row"><span>5 mins</span></div>
+              </div>
+            </article>
+
+            <article class="info-card secondary">
+              <div class="code-block">
+                <div><span class="code-line"><span class="num">1</span> FROM node</span></div>
+                <div><span class="code-line"><span class="num">2</span> RUN npm install</span></div>
+                <div><span class="code-line"><span class="num">3</span> WORKDIR /app</span></div>
+                <div><span class="code-line"><span class="num">4</span> COPY package*</span></div>
+              </div>
+              <div class="info-content">
+                <h3>How do I run a container?</h3>
+                <div class="meta-row"><span>6 mins</span></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="link-row">
+            <a href="#">View more in the Learning center</a>
+          </div>
+        </main>
+      </div>
+
+      <footer class="statusbar">
+        <div class="status-left">
+          <span class="status-dot"></span>
+          <span>Engine running</span>
+        </div>
+        <div class="divider"></div>
+        <div class="status-middle">RAM 0.73 GB CPU 0.08% Disk: 1.49 GB used (limit 1006.85 GB)</div>
+        <div class="status-right">Update version</div>
+      </footer>
+    </div>
+  </body>
+</html>
